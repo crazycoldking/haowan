@@ -1,6 +1,33 @@
 {
   "dates": [
     {
+      "date": "2026-12-01",
+      "total_count": 100,
+      "top_language": "C++",
+      "language_distribution": {
+        "C++": 25,
+        "C#": 21,
+        "Python": 20,
+        "TypeScript": 16,
+        "Rust": 9,
+        "C": 2,
+        "Swift": 1,
+        "Assembly": 1,
+        "Haskell": 1,
+        "Lua": 1,
+        "Java": 1,
+        "Go": 1,
+        "JavaScript": 1
+      },
+      "top_repo": {
+        "name": "trustno1-coder/VIctory-NVIDIA",
+        "stars": 11240,
+        "score": 81.14
+      },
+      "average_stars": 1335.61,
+      "total_stars": 133561
+    },
+    {
       "date": "2026-11-30",
       "total_count": 100,
       "top_language": "Python",

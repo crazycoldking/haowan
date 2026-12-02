@@ -1,6 +1,31 @@
 {
   "dates": [
     {
+      "date": "2026-12-02",
+      "total_count": 100,
+      "top_language": "Python",
+      "language_distribution": {
+        "Python": 37,
+        "C++": 23,
+        "Rust": 12,
+        "TypeScript": 12,
+        "C": 4,
+        "JavaScript": 3,
+        "HTML": 2,
+        "Go": 2,
+        "Lua": 2,
+        "Swift": 2,
+        "GLSL": 1
+      },
+      "top_repo": {
+        "name": "QuixiAI/nvdriver",
+        "stars": 5418,
+        "score": 81.6
+      },
+      "average_stars": 582.48,
+      "total_stars": 58248
+    },
+    {
       "date": "2026-12-01",
       "total_count": 100,
       "top_language": "C++",

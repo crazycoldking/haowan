@@ -1,6 +1,33 @@
 {
   "dates": [
     {
+      "date": "2026-12-05",
+      "total_count": 100,
+      "top_language": "Python",
+      "language_distribution": {
+        "Python": 28,
+        "Rust": 20,
+        "TypeScript": 11,
+        "JavaScript": 11,
+        "C++": 7,
+        "null": 7,
+        "Swift": 5,
+        "HTML": 3,
+        "C": 3,
+        "C#": 2,
+        "Go": 1,
+        "Jupyter Notebook": 1,
+        "Kotlin": 1
+      },
+      "top_repo": {
+        "name": "wrong-nebula/forma",
+        "stars": 8031,
+        "score": 84.08
+      },
+      "average_stars": 440.91,
+      "total_stars": 44091
+    },
+    {
       "date": "2026-12-04",
       "total_count": 100,
       "top_language": "Python",

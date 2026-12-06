@@ -1,6 +1,37 @@
 {
   "dates": [
     {
+      "date": "2026-12-06",
+      "total_count": 100,
+      "top_language": "Rust",
+      "language_distribution": {
+        "Rust": 23,
+        "Python": 22,
+        "TypeScript": 13,
+        "JavaScript": 11,
+        "C++": 6,
+        "null": 6,
+        "Swift": 5,
+        "Go": 4,
+        "HTML": 2,
+        "HLSL": 1,
+        "Lean": 1,
+        "C": 1,
+        "Jupyter Notebook": 1,
+        "Java": 1,
+        "Markdown": 1,
+        "Kotlin": 1,
+        "PHP": 1
+      },
+      "top_repo": {
+        "name": "gamingwithhomie/larp",
+        "stars": 2758,
+        "score": 83.68
+      },
+      "average_stars": 534.23,
+      "total_stars": 53423
+    },
+    {
       "date": "2026-12-05",
       "total_count": 100,
       "top_language": "Python",

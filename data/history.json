@@ -1,6 +1,40 @@
 {
   "dates": [
     {
+      "date": "2026-12-07",
+      "total_count": 100,
+      "top_language": "Rust",
+      "language_distribution": {
+        "Rust": 22,
+        "Python": 20,
+        "JavaScript": 12,
+        "TypeScript": 12,
+        "C++": 7,
+        "Swift": 6,
+        "null": 4,
+        "HTML": 2,
+        "C#": 2,
+        "Go": 2,
+        "Java": 2,
+        "HLSL": 1,
+        "Lean": 1,
+        "PowerShell": 1,
+        "Objective-C": 1,
+        "Jupyter Notebook": 1,
+        "Ruby": 1,
+        "COBOL": 1,
+        "Kotlin": 1,
+        "PHP": 1
+      },
+      "top_repo": {
+        "name": "larpcity/larp",
+        "stars": 6480,
+        "score": 86.98
+      },
+      "average_stars": 573.98,
+      "total_stars": 57398
+    },
+    {
       "date": "2026-12-06",
       "total_count": 100,
       "top_language": "Rust",

@@ -1,6 +1,35 @@
 {
   "dates": [
     {
+      "date": "2026-12-08",
+      "total_count": 100,
+      "top_language": "C++",
+      "language_distribution": {
+        "C++": 22,
+        "Python": 21,
+        "JavaScript": 18,
+        "Rust": 13,
+        "TypeScript": 10,
+        "null": 6,
+        "Swift": 2,
+        "HLSL": 1,
+        "Lean": 1,
+        "PowerShell": 1,
+        "Objective-C": 1,
+        "Typst": 1,
+        "HTML": 1,
+        "C#": 1,
+        "Dart": 1
+      },
+      "top_repo": {
+        "name": "larpcity/larp",
+        "stars": 10198,
+        "score": 87.01
+      },
+      "average_stars": 687.12,
+      "total_stars": 68712
+    },
+    {
       "date": "2026-12-07",
       "total_count": 100,
       "top_language": "Rust",

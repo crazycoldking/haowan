@@ -1,6 +1,35 @@
 {
   "dates": [
     {
+      "date": "2026-12-12",
+      "total_count": 100,
+      "top_language": "Python",
+      "language_distribution": {
+        "Python": 27,
+        "null": 19,
+        "JavaScript": 13,
+        "Rust": 13,
+        "C++": 7,
+        "TypeScript": 7,
+        "Go": 3,
+        "Swift": 3,
+        "C#": 2,
+        "HTML": 1,
+        "HLSL": 1,
+        "Jupyter Notebook": 1,
+        "Kotlin": 1,
+        "Java": 1,
+        "C": 1
+      },
+      "top_repo": {
+        "name": "51bodila/all-uncensored-ai",
+        "stars": 5471,
+        "score": 84.32
+      },
+      "average_stars": 900.13,
+      "total_stars": 90013
+    },
+    {
       "date": "2026-12-11",
       "total_count": 100,
       "top_language": "Python",

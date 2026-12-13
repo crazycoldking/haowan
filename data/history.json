@@ -1,6 +1,32 @@
 {
   "dates": [
     {
+      "date": "2026-12-13",
+      "total_count": 100,
+      "top_language": "Python",
+      "language_distribution": {
+        "Python": 31,
+        "null": 18,
+        "JavaScript": 12,
+        "Rust": 11,
+        "C++": 8,
+        "TypeScript": 7,
+        "Go": 4,
+        "Swift": 3,
+        "Kotlin": 2,
+        "C#": 2,
+        "HTML": 1,
+        "Jupyter Notebook": 1
+      },
+      "top_repo": {
+        "name": "tiann/iDroid",
+        "stars": 10786,
+        "score": 83.66
+      },
+      "average_stars": 827.47,
+      "total_stars": 82747
+    },
+    {
       "date": "2026-12-12",
       "total_count": 100,
       "top_language": "Python",

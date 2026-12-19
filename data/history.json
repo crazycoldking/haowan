@@ -1,6 +1,36 @@
 {
   "dates": [
     {
+      "date": "2026-12-19",
+      "total_count": 100,
+      "top_language": "Python",
+      "language_distribution": {
+        "Python": 30,
+        "Rust": 22,
+        "JavaScript": 10,
+        "TypeScript": 9,
+        "null": 6,
+        "Swift": 6,
+        "C++": 4,
+        "C#": 3,
+        "Go": 2,
+        "Kotlin": 2,
+        "C": 1,
+        "PowerShell": 1,
+        "HTML": 1,
+        "Java": 1,
+        "Objective-C++": 1,
+        "Objective-C": 1
+      },
+      "top_repo": {
+        "name": "anthropics/rattle",
+        "stars": 10008,
+        "score": 88.66
+      },
+      "average_stars": 958.43,
+      "total_stars": 95843
+    },
+    {
       "date": "2026-12-18",
       "total_count": 100,
       "top_language": "Python",

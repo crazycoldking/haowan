@@ -1,6 +1,37 @@
 {
   "dates": [
     {
+      "date": "2026-12-22",
+      "total_count": 100,
+      "top_language": "Python",
+      "language_distribution": {
+        "Python": 33,
+        "JavaScript": 12,
+        "Swift": 11,
+        "TypeScript": 9,
+        "Rust": 8,
+        "null": 7,
+        "C++": 6,
+        "C": 2,
+        "Go": 2,
+        "Java": 2,
+        "Kotlin": 2,
+        "HTML": 1,
+        "PowerShell": 1,
+        "Objective-C++": 1,
+        "Dart": 1,
+        "Lean": 1,
+        "Shell": 1
+      },
+      "top_repo": {
+        "name": "the-shop/mitnc",
+        "stars": 20117,
+        "score": 89.63
+      },
+      "average_stars": 1188.93,
+      "total_stars": 118893
+    },
+    {
       "date": "2026-12-21",
       "total_count": 100,
       "top_language": "Python",
